@@ -1,6 +1,7 @@
-Build poco libraries for QNX SDP7 (in MAC OS X)
+Build poco libraries using QNX SDP7.0 in MAC OS X
 
-Some projects in poco libraries use -ldl option to include dl library but QNX SDP7.0 doesn't have separate dl library - It's included in C library.  Therefore, some Makefiles in the project should be modified like below.
+Some projects in poco libraries use -ldl option to include dl library but QNX SDP7.0 doesn't have separate dl library - It's included in C library.  Therefore, some Makefiles in the project should be modified like below. 
+FYI, QNX is going to separate dl library from C library but it's not yet done as of July 2019. 
 
 
     | ifeq ($(POCO_CONFIG),FreeBSD)
